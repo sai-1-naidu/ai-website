@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Webpage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-gray-900">
+
+ 
+  <nav class="w-full bg-white/80 dark:bg-gray-900/80 backdrop-blur border-b border-gray-200 dark:border-gray-700">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="text-xl font-semibold tracking-wide text-gray-900 dark:text-white">BrandName</a>
+
+      <button class="md:hidden flex items-center text-gray-700 dark:text-gray-300"
+              onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+      <ul class="hidden md:flex space-x-8 text-gray-700 dark:text-gray-300">
+        <li><a href="#" class="hover:text-blue-600">Home</a></li>
+        <li><a href="#" class="hover:text-blue-600">Services</a></li>
+        <li><a href="#" class="hover:text-blue-600">About</a></li>
+        <li><a href="#" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+      <ul class="flex flex-col space-y-4 text-gray-700 dark:text-gray-300">
+        <li><a href="#" class="block">Home</a></li>
+        <li><a href="#" class="block">Services</a></li>
+        <li><a href="#" class="block">About</a></li>
+        <li><a href="#" class="block">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  
+  <section class="w-full py-24 bg-white dark:bg-gray-900">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      
+      <div class="space-y-6 text-center lg:text-left">
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white leading-tight">
+          Build Better Digital Products
+        </h1>
+        <p class="text-lg text-gray-600 dark:text-gray-300">
+          We help teams design, develop, and launch modern applications with confidence.
+        </p>
+        <a href="#"
+           class="inline-block px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
+          Get Started
+        </a>
+      </div>
+
+      <div class="flex justify-center lg:justify-end">
+        <img src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34?w=800&auto=format"
+             class="rounded-xl shadow-lg w-full max-w-md" alt="Tech workspace" />
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="w-full py-20 bg-gray-50 dark:bg-gray-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-gray-900 dark:text-white mb-12">Our Services</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+        <div class="p-8 bg-white dark:bg-gray-800 rounded-xl shadow-sm space-y-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-600" fill="none"
+               viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+          <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Consulting</h3>
+          <p class="text-gray-600 dark:text-gray-300">Expert strategy to build strong digital solutions.</p>
+        </div>
+
+        <div class="p-8 bg-white dark:bg-gray-800 rounded-xl shadow-sm space-y-4">
+          <svg xmlns="http://www.w3.org/200200/svg" class="h-10 w-10 text-blue-600" fill="none"
+               viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M3 7h18M3 12h18M3 17h18"/>
+          </svg>
+          <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Development</h3>
+          <p class="text-gray-600 dark:text-gray-300">High-quality engineering for web & mobile apps.</p>
+        </div>
+
+        <div class="p-8 bg-white dark:bg-gray-800 rounded-xl shadow-sm space-y-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-600" fill="none"
+               viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+          <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Automation</h3>
+          <p class="text-gray-600 dark:text-gray-300">Improve efficiency using smart automation tools.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="w-full py-20 bg-gray-50 dark:bg-gray-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white">Get in Touch</h2>
+        <p class="text-gray-600 dark:text-gray-300 mt-3">
+          Send us a message and our team will respond soon.
+        </p>
+      </div>
+
+      <form class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <input type="text" required placeholder="Your Name"
+               class="p-3 rounded-md border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 w-full focus:ring-2 focus:ring-blue-600">
+
+        <input type="email" required placeholder="Your Email"
+               class="p-3 rounded-md border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 w-full focus:ring-2 focus:ring-blue-600">
+
+        <textarea required placeholder="Your Message"
+                  class="md:col-span-2 p-3 rounded-md border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 w-full h-40 resize-none focus:ring-2 focus:ring-blue-600"></textarea>
+
+        <button type="submit"
+                class="md:col-span-2 w-full py-3 bg-blue-600 text-white font-medium rounded-md hover:bg-blue-700 transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+ 
+  <footer class="w-full bg-gray-900 text-gray-300 py-14">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
+
+      <div>
+        <h3 class="text-xl font-semibold text-white mb-3">BrandName</h3>
+        <p class="text-gray-400">Modern solutions crafted for business success.</p>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-3">Quick Links</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Home</a></li>
+          <li><a href="#" class="hover:text-white">Services</a></li>
+          <li><a href="#" class="hover:text-white">About</a></li>
+          <li><a href="#" class="hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-3">Follow Us</h4>
+        <div class="flex space-x-4 text-xl">
+          <span class="hover:text-white">🌐</span>
+          <span class="hover:text-white">🐦</span>
+          <span class="hover:text-white">📸</span>
+          <span class="hover:text-white">💼</span>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-3">Contact</h4>
+        <p>Email: support@example.com</p>
+        <p>Phone: +91 98765 43210</p>
+      </div>
+
+    </div>
+
+    <div class="text-center text-gray-500 text-sm mt-10">
+      © 2025 BrandName. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
