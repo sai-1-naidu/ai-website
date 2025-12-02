@@ -1,0 +1,152 @@
+prompt 1 - NAVIGATION BAR
+
+You are an expert UI engineer and front-end designer.  
+Generate a fully responsive navigation bar using pure HTML + Tailwind CSS.  
+Follow all rules below strictly:
+
+--- DESIGN REQUIREMENTS ---
+• Modern, clean, minimal visual style  
+• A left-aligned brand name (placeholder: "BrandName")  
+• Right-aligned navigation links (Home, Services, About, Contact)  
+• A mobile hamburger menu that collapses using simple Tailwind classes (no JS frameworks)  
+• Smooth spacing, padding, alignment  
+• Good visibility in light and dark backgrounds  
+• Menu should slide down on mobile (use hidden, flex, space-y utilities)  
+
+--- TECHNICAL REQUIREMENTS ---
+• Code must be clean, semantic HTML  
+• Only Tailwind classes allowed (no custom CSS)  
+• Ensure perfect mobile responsiveness  
+• Use accessible tags (nav, ul, button, aria-label, etc.)  
+• Output ONLY the <nav> section  
+• Must work independently and when combined with other sections  
+
+NOW GENERATE THE CODE.
+
+-----------------------------------------------------
+
+prompt 2 - Hero section
+
+Generate a modern hero section using HTML + Tailwind CSS.  
+Follow the requirements strictly:
+
+--- DESIGN RULES ---
+• A bold headline  
+• Short subtext explaining the product/service  
+• One strong CTA button  
+• An optional illustration/image on the right  
+• Layout: two-column on desktop, stacked on mobile  
+• Clean spacing, large typography, strong visual hierarchy  
+• Use an Unsplash image placeholder  
+• CTA button must include Tailwind hover styles  
+
+--- TECHNICAL RULES ---
+• Output ONLY the hero <section>  
+• Tailwind-only, mobile-responsive  
+• Professional modern design  
+• Padding: use py-20 or py-24  
+• Content centered on mobile, left-aligned on desktop  
+
+NOW GENERATE THE CODE.
+
+----------------------------------------------------
+prompt 3 - Services
+
+Generate a services/features section using Tailwind CSS.  
+Follow all rules:
+
+--- DESIGN REQUIREMENTS ---
+• 3–6 feature/cards  
+• Each card must have:
+   - An icon (Heroicons or Feather SVG)
+   - A feature title
+   - A 1–2 line description
+• Grid layout:
+   - 1 column on mobile
+   - 3 columns on desktop
+• Cards must include padding, rounded edges, shadow-sm  
+• Clean spacing and typography  
+• Section title: “Our Services”
+
+--- TECHNICAL RULES ---
+• Use HTML + Tailwind only  
+• Output ONLY this section  
+• Responsive grid using grid-cols-1 md:grid-cols-3  
+• Icons must be inline SVG  
+
+NOW GENERATE THE CODE.
+
+---------------------------------------------------------
+prompt 4 - contact form 
+
+Generate a contact/lead form section using HTML + Tailwind CSS.
+
+--- DESIGN RULES ---
+• Section title: “Get in Touch”  
+• Short subtext  
+• Form fields:
+    - Name
+    - Email
+    - Message (textarea)
+• A submit button with hover styles  
+• 2-column layout on desktop, stacked on mobile  
+• Soft background (bg-gray-50 preferred)  
+• Clean, modern spacing  
+
+--- TECHNICAL RULES ---
+• Basic validation: required, type="email"  
+• Tailwind styling: rounded-md, p-3, focus:ring, etc.  
+• Output ONLY this section  
+• Fully responsive  
+
+NOW GENERATE THE CODE.
+----------------------------------------------------------
+prompt 5 - Footer Section
+Generate a clean website footer using HTML + Tailwind CSS.
+
+--- DESIGN RULES ---
+• Four sections:
+   1. Brand name + short description
+   2. Quick links
+   3. Social media icons (Font Awesome Free)
+   4. Contact email + phone  
+• Full-width dark background (e.g., bg-gray-900)  
+• White/gray text  
+• Small copyright line  
+• Consistent spacing, clean layout  
+
+--- TECHNICAL RULES ---
+• Output ONLY the <footer>  
+• Use grid-cols-1 md:grid-cols-4  
+• Use inline Font Awesome free icons  
+• Tailwind-only  
+
+NOW GENERATE THE CODE.
+-------------------------------------------------------
+prompt 6 - Final meta 
+
+You are a senior front-end engineer.  
+Generate a complete, fully responsive modern webpage using HTML + Tailwind CSS.
+
+Include these 5 sections in this exact order:
+1. Navigation Bar  
+2. Hero Section  
+3. Services/Features  
+4. Contact/Lead Form  
+5. Footer Section  
+
+--- GLOBAL RULES ---
+• Use Tailwind CDN  
+• No external CSS  
+• Clean, modern, visually consistent UI  
+• Mobile-first responsive layouts  
+• Use Unsplash placeholder images  
+• Inline SVG icons for services  
+• Perfect spacing using py-20 or py-24  
+• Avoid lorem ipsum  
+• Write short professional text  
+• Output FULL HTML document only  
+  (<html>, <head>, Tailwind <script>, <body>)  
+
+NOW GENERATE THE COMPLETE RESPONSIVE PAGE.
+----------------------------------------------------------
